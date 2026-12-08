@@ -13,3 +13,5 @@ Includes:
 - **Daily Logs** — Progress, activities, and discoveries.
 
 *Documenting the process, one packet at a time.*
+
+![Image of a cat](./assets/cat.jpg)
